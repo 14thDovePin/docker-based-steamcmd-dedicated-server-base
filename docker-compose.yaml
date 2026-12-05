@@ -9,8 +9,9 @@ services:
       - sample_text="Hello World!!"
     volumes:
       - ./server-files:/home/steam/server-files
-      - ./server-data:/home/steam/SERVER_DATA
-    ports:
-      - 25565:25565
+      # Set the path to your game data directory.
+      - ./game-data:/home/steam/server-data
+    # ports:
+    #   - 12345:12345/udp
     stdin_open: true
     tty: true
